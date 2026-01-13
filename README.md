@@ -1,7 +1,7 @@
 # MonoHistory
 
 The **Command History** in Rhino is a core tool for professional workflows.  
-Unfortunately, the macOS version of Rhino does not meet my needs, so I wrote my own version — **MonoHistory**.  
+Unfortunately, the macOS version of Rhino does not meet my needs, so I wrote my own version - **MonoHistory**.  
 
 MonoHistory is a lightweight panel (native on macOS) that renders the command history as HTML styled with CSS.  
 The CSS can be modified and reloaded on the fly.
@@ -14,7 +14,7 @@ The CSS can be modified and reloaded on the fly.
 - CSS file is created on first run and recreated if deleted  
 - Live reload support for quick iteration  
 
-Currently, only selectors for numbers and the keyword **`Command:`** are implemented — more may follow.
+Currently, only selectors for numbers and the keyword **`Command:`** are implemented - more may follow.
 
 ---
 
@@ -34,7 +34,7 @@ You can edit this file directly and reload it from the command options.
 **MonoHistory panel in action**  
 ![MonoHistory panel](docs/Screenshot.01.png)
 
-**Customize with CSS — edit and live reload**  
+**Customize with CSS - edit and live reload**  
 ![CSS reload](docs/Screenshot.02.png)
 
 
