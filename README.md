@@ -44,24 +44,28 @@ You can edit this file directly and reload it from the command options.
 
 ```css
 body {
-    font: 12px Menlo, monospace;
+    font: 14px Menlo, monospace;
     margin: 8px;
     color: #111;
     background-color: #e7e7e7;
 }
 
 #log {
+    font-family: inherit;
     white-space: pre-wrap;
     overflow-wrap: anywhere;
     word-break: break-word;
 }
 /* Numbers */
 .num {
+    font-family: inherit;
     font-weight: bold;
     color:rgb(22, 58, 203);
 }
 /* 'Command' string */
 .cmd {
+    font-family: inherit;
     color: #b00000;
     font-weight: bold;
 }
+```
